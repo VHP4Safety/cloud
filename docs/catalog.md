@@ -23,11 +23,11 @@ A web-based tool for building, visualizing and analyzing Adverse Outcome Pathway
 
 ------------------------
 
-![AOP-Wiki logo](https://raw.githubusercontent.com/VHP4Safety/cloud/main/docs/service/aopwiki.png)
+![AOP-Wiki logo](https://raw.githubusercontent.com/VHP4Safety/cloud/main/docs/service/aopwiki_database.png)
 
 ## AOP-Wiki
 
-The primary web interface and authoring tool of the OECD Adverse Outcome Pathway Knowledge Base (AOP-KB). It lets users browse, search and collaboratively develop Adverse Outcome Pathways (AOPs) - including their Molecular Initiating Events, Key Events and Adverse Outcomes - and export AOP snapshots as HTML or PDF. [[more information](service/aopwiki.md)]
+The primary web interface and authoring tool of the OECD Adverse Outcome Pathway Knowledge Base (AOP-KB). It lets users browse, search and collaboratively develop Adverse Outcome Pathways (AOPs) - including their Molecular Initiating Events, Key Events and Adverse Outcomes - and export AOP snapshots as HTML or PDF. [[more information](service/aopwiki_database.md)]
 
 ------------------------
 

@@ -1,10 +1,10 @@
 {
-  "id": "aopwiki",
+  "id": "aopwiki_database",
   "service": "AOP-Wiki",
   "description": "The primary web interface and authoring tool of the OECD Adverse Outcome Pathway Knowledge Base (AOP-KB). It lets users browse, search and collaboratively develop Adverse Outcome Pathways (AOPs) - including their Molecular Initiating Events, Key Events and Adverse Outcomes - and export AOP snapshots as HTML or PDF.",
   "stage": "https://vhp4safety.github.io/glossary#VHP0000156",
   "substage": "https://vhp4safety.github.io/glossary#VHP0000023",
-  "screenshot": "aopwiki.png",
+  "screenshot": "aopwiki_database.png",
   "url": "https://aopwiki.org/",
   "doi": "",
   "deployment_docs": "",

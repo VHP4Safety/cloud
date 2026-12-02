@@ -127,7 +127,7 @@ A web application for visualization of Adverse Outcome Pathway (AOP) networks an
 
 #### AOP-Wiki
 
-The primary web interface and authoring tool of the OECD Adverse Outcome Pathway Knowledge Base (AOP-KB). It lets users browse, search and collaboratively develop Adverse Outcome Pathways (AOPs) - including their Molecular Initiating Events, Key Events and Adverse Outcomes - and export AOP snapshots as HTML or PDF. [[more information](service/aopwiki.md)]
+The primary web interface and authoring tool of the OECD Adverse Outcome Pathway Knowledge Base (AOP-KB). It lets users browse, search and collaboratively develop Adverse Outcome Pathways (AOPs) - including their Molecular Initiating Events, Key Events and Adverse Outcomes - and export AOP snapshots as HTML or PDF. [[more information](service/aopwiki_database.md)]
 
 #### ASReview
 
