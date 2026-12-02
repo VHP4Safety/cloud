@@ -1,0 +1,53 @@
+{
+  "id": "aopwiki_database",
+  "service": "AOP-Wiki",
+  "description": "The primary web interface and authoring tool of the OECD Adverse Outcome Pathway Knowledge Base (AOP-KB). It lets users browse, search and collaboratively develop Adverse Outcome Pathways (AOPs) - including their Molecular Initiating Events, Key Events and Adverse Outcomes - and export AOP snapshots as HTML or PDF.",
+  "stage": "https://vhp4safety.github.io/glossary#VHP0000156",
+  "substage": "https://vhp4safety.github.io/glossary#VHP0000023",
+  "screenshot": "aopwiki_database.png",
+  "url": "https://aopwiki.org/",
+  "doi": "",
+  "deployment_docs": "",
+  "developed-by-VHP": "false",
+  "instance": {
+    "type": "external",
+    "vhp-platform": "",
+    "url": "https://aopwiki.org/",
+    "license": "",
+    "source": "",
+    "docker": ""
+  },
+  "intro": {
+    "title": "AOP-Wiki introduction",
+    "url": "https://docs.vhp4safety.nl/en/latest/tutorials/aopwiki/aopwiki.html"
+  },
+  "workflow": {
+    "title": "AOPLink: Extracting and Analyzing Data Related to an AOP of Interest",
+    "url": "https://docs.vhp4safety.nl/en/latest/tutorials/aoplink/aoplink.html"
+  },
+  "provider": {
+    "contact": {
+      "name": "",
+      "email": "",
+      "vhp-partner": ""
+    },
+    "url": "https://aopwiki.org/",
+    "name": "Society for the Advancement of Adverse Outcome Pathways (SAAOP), under the OECD AOP Knowledge Base"
+  },
+  "access": {
+    "API": "No",
+    "login": "No"
+  },
+  "ELIXIR": {
+    "biotools": "aop-wiki",
+    "tess": "AOP-Wiki"
+  },
+  "regulatory-question": {
+    "1a": "false",
+    "1b": "false",
+    "2a": "false",
+    "2b": "false",
+    "3a": "false",
+    "3b": "true"
+  }
+}

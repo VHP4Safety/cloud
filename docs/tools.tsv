@@ -1,6 +1,7 @@
 ID	Name	URL	CloudURL
 aop-builder	AOP-Builder	https://github.com/VHP4Safety/aop-builder	https://github.com/VHP4Safety/aop-builder
 aopsuite	AOP-Suite	https://aopsuite.cloud.vhp4safety.nl/	https://aopsuite.cloud.vhp4safety.nl/
+aopwiki_database	AOP-Wiki	https://aopwiki.org/	https://aopwiki.org/
 aopwiki_rdf_dashboard	AOP-Wiki RDF Dashboard	https://aopwiki-dashboard.vhp4safety.nl/	https://aopwiki-dashboard.vhp4safety.nl/
 aopwiki	AOP-Wiki Snorql UI	https://aopwiki.rdf.bigcat-bioinformatics.org/	https://aopwiki.rdf.bigcat-bioinformatics.org/
 aopwikiapi	AOP-Wiki API	https://aopwiki.rdf.bigcat-bioinformatics.org/api/docs	https://aopwiki.rdf.bigcat-bioinformatics.org/api/docs
