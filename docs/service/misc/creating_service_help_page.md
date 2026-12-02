@@ -50,7 +50,8 @@ Creating just the `.json` file will be sufficient to add the service in the cata
 
 ## 3. Requesting a Service by Contacting Work Package 1.1.
 
-As the final option, you can contact Work Package 1.1 under [Research Line 1](https://www.sciencrew.com/c/6621/a/329042509?title=RL1__Building_the_Virtual_Human_Platform) to make a request for a service. You can contact ozan.cinar@maastrichtuniversity.nl to make the request. You will then be asked the information that is necessary to create an entry in the catalog for the service you request and an issue will be created in the Cloud repository based on the information you provide. 
+As the final option, you can contact Work Package 1.1 under [Research Line 1](https://www.vhp4safety.nl/about/research-lines/rl1/) to make a request for a service.
+You can contact egon.willighagen@maastrichtuniversity.nl to make the request. You will then be asked the information that is necessary to create an entry in the catalog for the service you request and an issue will be created in the Cloud repository based on the information you provide. 
 
 Please note that we ask you to take this option only if the two previous options are not available for you. We prefer to keep the person who requested or created the service in the version controlling enabled by GitHub to be able to keep track of changes in the repository. 
 
