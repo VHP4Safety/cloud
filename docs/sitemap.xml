@@ -4,7 +4,7 @@
       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
       xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
       http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<!-- Sitemap created on 2026-11-16 16:04:12.995528. -->
+<!-- Sitemap created on 2026-12-02 13:04:37.385022. -->
 
 <!-- parsing file: docs/service/aop-builder.json -->
 <url>
@@ -15,6 +15,12 @@
 <!-- parsing file: docs/service/aopsuite.json -->
 <url>
   <loc>https://cloud.vhp4safety.nl/service/aopsuite.html</loc>
+  <priority>1.00</priority>
+  <changefreq>weekly</changefreq>
+</url>
+<!-- parsing file: docs/service/aopwiki_database.json -->
+<url>
+  <loc>https://cloud.vhp4safety.nl/service/aopwiki.html</loc>
   <priority>1.00</priority>
   <changefreq>weekly</changefreq>
 </url>
