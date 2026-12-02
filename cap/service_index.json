@@ -33,6 +33,23 @@
     "reg_q_3a": "false",
     "reg_q_3b": "false"
   },
+  "aopwiki": {
+    "id": "aopwiki",
+    "service": "AOP-Wiki",
+    "description": "The primary web interface and authoring tool of the OECD Adverse Outcome Pathway Knowledge Base (AOP-KB). It lets users browse, search and collaboratively develop Adverse Outcome Pathways (AOPs) - including their Molecular Initiating Events, Key Events and Adverse Outcomes - and export AOP snapshots as HTML or PDF.",
+    "html_name": "aopwiki_database.html",
+    "md_file_name": "aopwiki_database.md",
+    "png_file_name": "aopwiki.png",
+    "stage": "https://vhp4safety.github.io/glossary#VHP0000156",
+    "main_url": "https://aopwiki.org/",
+    "inst_url": "https://aopwiki.org/",
+    "reg_q_1a": "false",
+    "reg_q_1b": "false",
+    "reg_q_2a": "false",
+    "reg_q_2b": "false",
+    "reg_q_3a": "false",
+    "reg_q_3b": "true"
+  },
   "aopwikiapi": {
     "id": "aopwikiapi",
     "service": "AOP-Wiki API",
@@ -66,23 +83,6 @@
     "reg_q_2b": "false",
     "reg_q_3a": "false",
     "reg_q_3b": "false"
-  },
-  "aopwiki": {
-    "id": "aopwiki",
-    "service": "AOP-Wiki Snorql UI",
-    "description": "A web-based SPARQL query interface for the AOP-Wiki RDF endpoint, with CodeMirror syntax highlighting, on-the-fly example queries pulled from GitHub, shareable permalinks, and CSV/JSON/XML export.",
-    "html_name": "aopwiki.html",
-    "md_file_name": "aopwiki.md",
-    "png_file_name": "aopwiki.png",
-    "stage": "https://vhp4safety.github.io/glossary#VHP0000156",
-    "main_url": "https://aopwiki.rdf.bigcat-bioinformatics.org/",
-    "inst_url": "https://aopwiki.rdf.bigcat-bioinformatics.org/",
-    "reg_q_1a": "false",
-    "reg_q_1b": "false",
-    "reg_q_2a": "false",
-    "reg_q_2b": "false",
-    "reg_q_3a": "false",
-    "reg_q_3b": "true"
   },
   "arrayanalysis": {
     "id": "arrayanalysis",
