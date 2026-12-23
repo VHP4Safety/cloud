@@ -83,7 +83,7 @@ A web-based SPARQL query interface for the AOP-Wiki RDF endpoint, with CodeMirro
 
 * License: GPL-3.0
 
-* Source Code: [https://github.com/marvinm2/aopwiki-snorql-extended](https://github.com/marvinm2/aopwiki-snorql-extended)
+* Source Code: [https://github.com/marvinm2/AOP-Wiki-Snorql-UI](https://github.com/marvinm2/AOP-Wiki-Snorql-UI)
 
 * Docker: [https://hub.docker.com/r/aammar/snorql-httpd](https://hub.docker.com/r/aammar/snorql-httpd)
 

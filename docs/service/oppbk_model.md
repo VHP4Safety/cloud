@@ -7,9 +7,9 @@ An online physiologically based pharmacokinetic model for organophosphates
 
 ![OP PBK Model logo](https://raw.githubusercontent.com/VHP4Safety/cloud/main/docs/service/oppbk_model.png)
 
-**Main Webpage:** [http://oppbk.cloud.vhp4safety.nl/](http://oppbk.cloud.vhp4safety.nl/)
+**Main Webpage:** [https://oppbk.cloud.vhp4safety.nl/](https://oppbk.cloud.vhp4safety.nl/)
 
-**Tool Webpage:** [http://oppbk.cloud.vhp4safety.nl/](http://oppbk.cloud.vhp4safety.nl/)
+**Tool Webpage:** [https://oppbk.cloud.vhp4safety.nl/](https://oppbk.cloud.vhp4safety.nl/)
 
 ## Contact
 
@@ -56,7 +56,7 @@ An online physiologically based pharmacokinetic model for organophosphates
 
 * Sub-Stage: https://vhp4safety.github.io/glossary#VHP0000061
 
-* Development Cloud: [http://oppbk.cloud.vhp4safety.nl/](http://oppbk.cloud.vhp4safety.nl/) 
+* Development Cloud: [https://oppbk.cloud.vhp4safety.nl/](https://oppbk.cloud.vhp4safety.nl/) 
 
 * Login Required: Not available
 
@@ -106,6 +106,6 @@ An online physiologically based pharmacokinetic model for organophosphates
     "@id" : "https://vhp4safety.github.io/cloud/service/oppbk_model",
     "name": "OP PBK Model",
     "description": "An online physiologically based pharmacokinetic model for organophosphates",
-    "url": "http://oppbk.cloud.vhp4safety.nl/"
+    "url": "https://oppbk.cloud.vhp4safety.nl/"
   }
 </script>

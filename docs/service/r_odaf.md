@@ -82,7 +82,7 @@ An R Shiny interface for the R-ODAF framework that provides standardised RNA-seq
 
 * License: MIT
 
-* Source Code: [https://github.com/fcaiment/R-ODAF/tree/shiny-version](https://github.com/fcaiment/R-ODAF/tree/shiny-version)
+* Source Code: [https://github.com/TGX-UM/R-ODAF-Shiny](https://github.com/TGX-UM/R-ODAF-Shiny)
 
 * Docker: []()
 
