@@ -193,14 +193,6 @@ A web-accessible registry for managing, sharing and organising research data and
 
 ------------------------
 
-![Fairspace logo](https://raw.githubusercontent.com/VHP4Safety/cloud/main/docs/service/fairspace.png)
-
-## Fairspace
-
-An open source RDF-based data management platform for importing and exporting research-relevant metadata [[more information](service/fairspace.md)]
-
-------------------------
-
 ![Farmacotherapeutisch Kompas logo](https://raw.githubusercontent.com/VHP4Safety/cloud/main/docs/service/farmacokompas.png)
 
 ## Farmacotherapeutisch Kompas

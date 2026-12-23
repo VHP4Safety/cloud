@@ -12,7 +12,7 @@ A Dutch online resource for gathering data on the pharmacology, adverse effects,
 
 ## Contact
 
-**Contact Person(s):** The Hyve (office@thehyve.nl)
+**Contact Person(s):** FAIRDOM (community@fair-dom.org)
 
 **Provider Institute:** [Zorginstituut Nederland](https://www.farmacotherapeutischkompas.nl/algemeen/contact)
 
