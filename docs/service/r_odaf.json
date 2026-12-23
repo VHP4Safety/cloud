@@ -13,7 +13,7 @@
     "url": "https://r-odaf.nl/",
     "license": "MIT",
     "version": "",
-    "source": "https://github.com/fcaiment/R-ODAF/tree/shiny-version",
+    "source": "https://github.com/TGX-UM/R-ODAF-Shiny",
     "docker": "",
     "TRL": ""
   },

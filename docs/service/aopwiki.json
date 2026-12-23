@@ -14,7 +14,7 @@
     "vhp-platform": "Development",
     "url": "https://aopwiki.rdf.bigcat-bioinformatics.org/",
     "license": "GPL-3.0",
-    "source": "https://github.com/marvinm2/aopwiki-snorql-extended",
+    "source": "https://github.com/marvinm2/AOP-Wiki-Snorql-UI",
     "docker": "https://hub.docker.com/r/aammar/snorql-httpd"
   },
   "intro": {
