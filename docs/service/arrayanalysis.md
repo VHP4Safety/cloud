@@ -79,7 +79,7 @@ A user-interface for preprocessing and statistically analyzing RNA-sequencing an
 
 * Citation: [10.1093/nar/gkt293](https://doi.org/10.1093/nar/gkt293)
 
-* Version: 0.1.2
+* Version: 0.1.5
 
 * License: CC-BY-4.0
 
