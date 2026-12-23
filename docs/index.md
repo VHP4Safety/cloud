@@ -177,10 +177,6 @@ An online repository for inventarisation of official reports from the European M
 
 An open source, user friendly and web based prediction tool that uses molecular docking to predict binding of compounds to 14 different nuclear receptors. [[more information](service/endocrine_disruptome.md)]
 
-#### Fairspace
-
-An open source RDF-based data management platform for importing and exporting research-relevant metadata [[more information](service/fairspace.md)]
-
 #### Flame
 
 An open source web application for building predictive models from biologically annotated chemical structures using predefined workflows. [[more information](service/flame.md)]
